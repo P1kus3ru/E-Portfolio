@@ -162,6 +162,7 @@ const Resume = () => {
                     <div className="text-sm text-neutral-500 whitespace-nowrap ml-4">{x.date}</div>
                   </div>
                   <p className="text-sm text-neutral-700 mt-1">{x.desc}</p>
+                  <p className="text-xs text-blue-700 mt-1">{x.skills.join(" · ")}</p>
                 </div>
               ))}
             </div>

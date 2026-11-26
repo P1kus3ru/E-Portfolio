@@ -20,7 +20,7 @@ const enGB = {
     resumeDownloadButton: "Download PDF",
     aboutMeHeading: "About me",
     aboutMeText:
-      "I'm looking for a job in IT. My focus used to be programming, but with AI taking over more and more of the routine work, I'm also open to other IT directions.",
+      "Building on my studies, I'm mainly looking for a job in development. I'm also drawn to fields such as cybersecurity, IoT and AI, and I'm keen to keep growing in those areas.",
     softSkillsHeading: "Soft skills",
     drivingLicenseLabel: "Driving licence",
   },

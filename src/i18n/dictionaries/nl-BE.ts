@@ -20,7 +20,7 @@ const nlBE = {
     resumeDownloadButton: "PDF downloaden",
     aboutMeHeading: "Over mezelf",
     aboutMeText:
-      "Ik ben op zoek naar een job in IT. Mijn focus lag op programmeren, maar met AI die steeds meer van het routinewerk overneemt, sta ik ook open voor andere IT-richtingen.",
+      "Met mijn opleiding als basis ben ik vooral op zoek naar een job in development. Daarnaast boeien ook domeinen zoals cybersecurity, IoT en AI me, en verdiep ik me daar graag verder in.",
     softSkillsHeading: "Soft skills",
     drivingLicenseLabel: "Rijbewijs",
   },

@@ -20,7 +20,7 @@ const fr = {
     resumeDownloadButton: "Télécharger le PDF",
     aboutMeHeading: "À propos de moi",
     aboutMeText:
-      "Je suis à la recherche d'un emploi dans l'IT. Je me concentrais sur la programmation, mais avec l'IA qui prend en charge de plus en plus le travail de routine, je suis aussi ouvert à d'autres orientations IT.",
+      "Dans la continuité de mes études, je cherche principalement un emploi dans le développement. Des domaines comme la cybersécurité, l'IoT et l'IA me passionnent également, et j'aimerais continuer à m'y perfectionner.",
     softSkillsHeading: "Soft skills",
     drivingLicenseLabel: "Permis de conduire",
   },
