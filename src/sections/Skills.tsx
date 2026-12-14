@@ -28,7 +28,7 @@ const Skills = () => {
                     <h2 className="card-title">{t.sections.programmingLanguagesHeading}</h2>
                     <p className="flex flex-wrap gap-3">
                       {proglangs.map((x)=>(
-                        <x.Icon key={x.name} size={50}/>
+                        <span key={x.name} title={x.name}><x.Icon size={50}/></span>
                       ))}
                     </p>
                   </div>

@@ -26,8 +26,8 @@ const Resume = () => {
       >
         <FaDownload /> {t.sections.resumeDownloadButton}
       </button>
-      <div className="w-[210mm] min-h-[297mm] bg-white text-neutral-900 shadow-xl print:shadow-none flex">
-        <aside className="w-[70mm] shrink-0 bg-slate-800 text-white p-[10mm] flex flex-col gap-8">
+      <div className="w-[210mm] min-h-[297mm] bg-white text-neutral-900 shadow-xl print:shadow-none print:min-h-0 print:h-[296mm] print:overflow-hidden flex">
+        <aside className="w-[70mm] shrink-0 bg-slate-800 text-white p-[10mm] flex flex-col gap-6">
           <div className="flex flex-col items-center text-center gap-3">
             <Image
               src={avatar}
@@ -116,10 +116,7 @@ const Resume = () => {
             </h2>
             <div className="flex flex-col gap-2">
               {softSkills.map((x) => (
-                <div key={x.name} className="text-sm">
-                  <div className="font-semibold">{x.name}</div>
-                  <div className="text-xs text-white/70">{x.desc}</div>
-                </div>
+                <div key={x.name} className="text-sm font-semibold">{x.name}</div>
               ))}
             </div>
           </div>

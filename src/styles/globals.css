@@ -32,4 +32,10 @@
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
     }
+
+    /* Don't print the dark theme background on any (partial) extra page. */
+    html,
+    body {
+        background: white !important;
+    }
 }

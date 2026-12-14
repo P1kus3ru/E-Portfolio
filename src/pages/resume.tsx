@@ -12,7 +12,7 @@ const ResumePage: NextPage = () => {
         <meta name="description" content={t.meta.description} />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <main className="flex min-h-screen flex-col items-center print:block">
+      <main className="flex min-h-screen flex-col items-center print:block print:min-h-0">
         <Resume />
       </main>
     </>

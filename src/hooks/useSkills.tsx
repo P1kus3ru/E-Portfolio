@@ -1,5 +1,5 @@
 import { FaPython, FaReact, FaHtml5, FaJava, FaCss3Alt, FaGitAlt, FaJs, FaNodeJs, FaSwift, FaPhp } from 'react-icons/fa';
-import { SiKotlin, SiSharp } from 'react-icons/si';
+import { SiKotlin, SiSharp, SiTypescript, SiNextdotjs, SiCplusplus, SiDotnet } from 'react-icons/si';
 import { useRouter } from "next/router";
 import { DEFAULT_LOCALE, type Locale } from "~/i18n/locales";
 
@@ -41,17 +41,41 @@ const softSkillsContent: Record<Locale, SoftSkill[]> = {
       name: 'Communicatie & klantgerichtheid',
       desc: '3 jaar lesgeven aan Codefever, waarbij ik technische concepten helder uitleg aan cursisten.',
     },
+    {
+      name: 'Teamwork',
+      desc: 'Teamprojecten aan HoGent voor Fluvius en Delaware, en Rummikub samen met drie medestudenten.',
+    },
+    {
+      name: 'Leergierig',
+      desc: 'Twee opleidingen (Toegepaste informatica en Elektronica-ICT) en nieuwe tools zoals Claude Code tijdens mijn zomerjob bij Qity.',
+    },
   ],
   "en-GB": [
     {
       name: 'Communication & client focus',
       desc: '3 years teaching at Codefever, explaining technical concepts clearly to students.',
     },
+    {
+      name: 'Teamwork',
+      desc: 'Team projects at HoGent for Fluvius and Delaware, and Rummikub together with three fellow students.',
+    },
+    {
+      name: 'Eager to learn',
+      desc: 'Two degrees (Applied Computer Science and Electronics-ICT), and new tools such as Claude Code during my summer job at Qity.',
+    },
   ],
   fr: [
     {
       name: 'Communication & sens du client',
       desc: "3 ans d'enseignement chez Codefever, où j'explique des concepts techniques de façon claire aux participants.",
+    },
+    {
+      name: "Travail d'équipe",
+      desc: "Projets d'équipe à la HoGent pour Fluvius et Delaware, et Rummikub avec trois autres étudiants.",
+    },
+    {
+      name: "Envie d'apprendre",
+      desc: "Deux formations (Informatique appliquée et Électronique-ICT), et de nouveaux outils comme Claude Code pendant mon job d'été chez Qity.",
     },
   ],
 };
@@ -108,6 +132,22 @@ export default function useSkills() {
         {
           name: 'PHP',
           Icon: ({size}:IconProps) => <FaPhp size={size}/>,
+        },
+        {
+          name: 'TypeScript',
+          Icon: ({size}:IconProps) => <SiTypescript size={size}/>,
+        },
+        {
+          name: 'Next.js',
+          Icon: ({size}:IconProps) => <SiNextdotjs size={size}/>,
+        },
+        {
+          name: 'C/C++',
+          Icon: ({size}:IconProps) => <SiCplusplus size={size}/>,
+        },
+        {
+          name: '.NET / Blazor',
+          Icon: ({size}:IconProps) => <SiDotnet size={size}/>,
         },
     ];
     return {langs, proglangs, softSkills}
